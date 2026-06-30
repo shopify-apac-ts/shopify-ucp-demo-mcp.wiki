@@ -33,3 +33,6 @@ https://github.com/user-attachments/assets/18a35d41-172e-491f-87bd-e0f778f1d52a
 ---
 
 For the full list of sample prompts, see the [README](../blob/main/README.md#more-sample-prompts).
+
+# Page
+https://shopify-apac-ts.github.io/shopify-ucp-demo-mcp/docs/
