@@ -10,7 +10,10 @@ The AI agent:
 3. Calls `get_product_details` to retrieve variants, sizes, and checkout URLs
 4. Initiates checkout via `create_checkout` / falls back to `checkoutUrl` if the shop is not UCP-enabled
 
-https://github.com/user-attachments/assets/74f64ff2-506c-49eb-85c6-74bf4cd530c8
+
+https://github.com/user-attachments/assets/18a35d41-172e-491f-87bd-e0f778f1d52a
+
+
 
 ---
 
