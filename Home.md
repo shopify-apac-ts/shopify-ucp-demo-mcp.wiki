@@ -1,22 +1,15 @@
 # Demo
 
-The following demo shows a full product discovery and checkout flow using this MCP server.
+The following demo shows Claude mobile using this MCP server as a custom connector for product discovery and checkout handoff.
 
-**Prompt used:** `American-made jeans available in Tokyo.`
+**Initial prompt used:** `中年男性向けの夏のシャツをUCPで探して`
 
-The AI agent:
-1. Detects "Tokyo" from the prompt and sets `ships_to: "JP"`
-2. Calls `search_products` to find American-made jeans shipping to Japan
-3. Calls `get_product_details` to retrieve variants, sizes, and checkout URLs
-4. Initiates checkout via `create_checkout` / falls back to `checkoutUrl` if the shop is not UCP-enabled
+**Follow-up prompts shown in the video:**
 
-
-https://github.com/user-attachments/assets/18a35d41-172e-491f-87bd-e0f778f1d52a
-
-
-
----
-
-For the full list of sample prompts, see the [README](../blob/main/README.md#more-sample-prompts).
-
-
+```text
+商品画像
+リネンシャツ
+ブラックM
+名前は山田太郎、メールアドレスは test@example.com 配送先は東京都のWeWork アイスバーグで。
+1F, 6丁目-12-18 神宮前 渋谷区 東京都 150-0001
+氏名は山田太郎、電話番号は、09012345678
