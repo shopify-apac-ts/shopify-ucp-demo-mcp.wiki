@@ -32,6 +32,11 @@ https://github.com/user-attachments/assets/18a35d41-172e-491f-87bd-e0f778f1d52a
 
 ---
 
+
+https://github.com/user-attachments/assets/777aaa74-5622-4e18-9d01-77231b235737
+
+
+
 For the full list of sample prompts, see the [README](../blob/main/README.md#more-sample-prompts).
 
 # Page
