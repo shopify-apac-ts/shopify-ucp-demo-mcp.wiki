@@ -65,7 +65,10 @@ This demo shows a buyer taking a photo of shoes at home, asking Claude mobile to
 6. Claude provides a merchant cart/checkout link
 7. Hosted checkout opens in the in-app browser
 
-https://github.com/user-attachments/assets/777aaa74-5622-4e18-9d01-77231b235737
+
+https://github.com/user-attachments/assets/509d4e3e-c904-4195-bcfa-9dd7ecc5fc62
+
+
 
 ---
 
