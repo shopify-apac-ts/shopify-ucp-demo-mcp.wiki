@@ -68,7 +68,7 @@ This demo shows a buyer using a photo of shoes to search for similar new product
 9. Hosted checkout opens with buyer information prefilled
 10. `complete_checkout` is not called inside Claude
 
-https://github.com/user-attachments/assets/<new-demo-2-video-asset-id>
+https://github.com/user-attachments/assets/509d4e3e-c904-4195-bcfa-9dd7ecc5fc62
 
 ---
 
