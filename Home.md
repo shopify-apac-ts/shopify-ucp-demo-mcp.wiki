@@ -36,49 +36,50 @@ https://github.com/user-attachments/assets/18a35d41-172e-491f-87bd-e0f778f1d52a
 
 ---
 
-## Demo 2: Image Similarity Search And Checkout Handoff
+## Demo 2: Image Similarity, Metadata Comparison, And Checkout Handoff
 
-This demo shows a buyer taking a photo of shoes at home, asking Claude mobile to find similar shoes through UCP, selecting an image/result, choosing a size, and opening the merchant checkout.
+This demo shows a buyer using a photo of shoes to search for similar new products available in Japan. Claude compares product metadata, checks size availability and purchase options, displays the selected product image, and prepares checkout before handing the buyer off to hosted checkout.
 
 **Initial prompt used:**
 
 | Language | Prompt |
 |---|---|
-| Japanese | `この写真と似たシューズをUCPで探して。` |
-| English | `Find shoes similar to this photo using UCP.` |
+| Japanese | `この写真に似たシューズをUCPで探して。日本に配送可能な新品に限定し、素材、特徴、在庫、購入方法を比較して。商品画像も表示して。` |
+| English | `Find shoes similar to this photo using UCP. Limit the results to new products that can be shipped to Japan, compare their materials, features, availability, and purchase methods, and show product images.` |
 
 **Follow-up prompts shown in the video:**
 
 | Step | Japanese | English |
 |---|---|---|
-| Image selection | `1の画像` | `Image 1.` |
-| Image selection | `2の画像` | `Image 2.` |
-| Size selection | `27cmサイズで` | `In size 27 cm.` |
+| Size and availability | `27cmで在庫がありAI内で購入を進められる候補を探して。` | `Find an in-stock option in size 27 cm for which the purchase can be progressed within the AI.` |
+| Product image | `商品画像を表示して` | `Show the product image.` |
+| Variant and buyer details | `白で。山田太郎。test@example.com 1F, 6丁目-12-18 神宮前 渋谷区 東京都 150-0001` | `White. Taro Yamada. test@example.com. 1F, 6-12-18 Jingumae, Shibuya-ku, Tokyo 150-0001.` |
 
 **Flow shown:**
 
-1. Attached shoe photo is checked and encoded as base64
-2. `search_products` is used for image similarity search
-3. Claude compares similar shoe images/results
-4. Buyer selects a preferred image/result
-5. Buyer specifies `27cm`
-6. Claude provides a merchant cart/checkout link
-7. Hosted checkout opens in the in-app browser
+1. The attached shoe photo is used for image similarity search
+2. `search_products` returns candidates that can ship to Japan
+3. Claude compares materials, features, availability, and purchase methods using Global Catalog metadata
+4. `get_product_details` checks for an in-stock option around size 27 cm
+5. Claude identifies available colors and displays the selected product image
+6. The buyer selects white and provides contact and delivery details
+7. `create_checkout` creates the checkout
+8. Payment cannot be completed inside the AI, so Claude escalates to hosted checkout
+9. Hosted checkout opens with buyer information prefilled
+10. `complete_checkout` is not called inside Claude
 
-
-https://github.com/user-attachments/assets/509d4e3e-c904-4195-bcfa-9dd7ecc5fc62
-
-
+https://github.com/user-attachments/assets/<new-demo-2-video-asset-id>
 
 ---
 
 ## Source And Docs
 
-- [README](../blob/main/README.md#more-sample-prompts)
+- [README](../blob/main/README.md)
 - [MCP server source](../blob/main/src/server.ts)
 - [Catalog wrapper source](../blob/main/src/catalog.ts)
 - [Checkout wrapper source](../blob/main/src/checkout.ts)
 - [Shopify Global Catalog](https://shopify.dev/docs/agents/catalog/global-catalog)
+- [Shopify Global Catalog extension](https://shopify.dev/docs/agents/catalog/global-catalog-extension)
 - [Shopify Cart and Checkout](https://shopify.dev/docs/agents/carts-and-checkout)
 
 ## Page
