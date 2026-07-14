@@ -82,6 +82,6 @@ https://github.com/user-attachments/assets/509d4e3e-c904-4195-bcfa-9dd7ecc5fc62
 - [Shopify Global Catalog extension](https://shopify.dev/docs/agents/catalog/global-catalog-extension)
 - [Shopify Cart and Checkout](https://shopify.dev/docs/agents/carts-and-checkout)
 
-## Page
+## Page (UCP Concept / Overview / FAQ)
 
 https://shopify-apac-ts.github.io/shopify-ucp-demo-mcp/docs/
