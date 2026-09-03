@@ -32,7 +32,9 @@ This page includes two Claude mobile demos using this MCP server as a custom con
 4. `create_checkout`
 5. Hosted checkout handoff
 
-https://github.com/user-attachments/assets/18a35d41-172e-491f-87bd-e0f778f1d52a
+https://github.com/user-attachments/assets/dadf695d-17ac-4469-bd24-5557715a7012
+
+
 
 ---
 
@@ -68,7 +70,9 @@ This demo shows a buyer using a photo of shoes to search for similar new product
 9. Hosted checkout opens with buyer information prefilled
 10. `complete_checkout` is not called inside Claude
 
-https://github.com/user-attachments/assets/509d4e3e-c904-4195-bcfa-9dd7ecc5fc62
+https://github.com/user-attachments/assets/c3dbdac0-8fb0-4e03-b71a-ce5a9b0abe5b
+
+
 
 ---
 
